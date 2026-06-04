@@ -149,3 +149,5 @@ If you have production data:
 ## Next step
 
 Once you have at least 10 examples, go to `03-llm-as-judge.md` to configure the judge that will score them automatically.
+
+This same test suite is the input set for prompt A/B testing — see `../prompts/03-testing.md`. Build it once, use it for both.

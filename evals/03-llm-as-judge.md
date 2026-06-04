@@ -152,3 +152,5 @@ When a production metric dips, pull a sample of real interactions from that peri
 ## Next step
 
 With your scorecard, test suite, and judge configured, go to `04-pyramid.md` to wire up the three layers of your eval system end to end.
+
+Your judge setup is also used directly for prompt A/B testing — see `../prompts/03-testing.md` for how to use the same judge to compare prompt variants before shipping.

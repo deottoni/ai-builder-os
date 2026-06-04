@@ -11,7 +11,7 @@ Each system is designed to be filled in for your use case. Open Claude Code in a
 | Framework | What it is | Status |
 |---|---|---|
 | [`evals/`](evals/) | Scorecard design, test suites, LLM-as-judge, the eval pyramid | ✅ Available |
-| `prompts/` | Prompt engineering system — versioning, testing, pattern library | 🔜 Coming |
+| [`prompts/`](prompts/) | Pattern library, versioning, A/B testing, one-off flow | ✅ Available |
 | `context/` | Context engineering — what goes in context windows, when, and how | 🔜 Coming |
 | `models/` | Model selection framework — picking the right model for the job | 🔜 Coming |
 | `cost/` | Cost and token management — estimating, tracking, optimizing | 🔜 Coming |
