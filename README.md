@@ -1,0 +1,44 @@
+# AI Builder OS
+
+Practical systems for people who build with AI — not theory, not tutorials. Frameworks I built and use, made generic enough for anyone to run.
+
+Each system is designed to be filled in for your use case. Open Claude Code in any folder — the `CLAUDE.md` will guide you through the setup.
+
+---
+
+## What's here
+
+| Framework | What it is | Status |
+|---|---|---|
+| [`evals/`](evals/) | Scorecard design, test suites, LLM-as-judge, the eval pyramid | ✅ Available |
+| `prompts/` | Prompt engineering system — versioning, testing, pattern library | 🔜 Coming |
+| `context/` | Context engineering — what goes in context windows, when, and how | 🔜 Coming |
+| `models/` | Model selection framework — picking the right model for the job | 🔜 Coming |
+| `cost/` | Cost and token management — estimating, tracking, optimizing | 🔜 Coming |
+| `agents/` | Multi-agent orchestration patterns | 🔜 Coming |
+| `os/` | Full AI OS setup — CLAUDE.md patterns, session protocol, memory system | 🔜 Coming |
+
+---
+
+## How to use any framework
+
+1. Navigate to the framework folder
+2. Open Claude Code: `claude` in that folder
+3. The `CLAUDE.md` will ask you the right questions and guide you through filling it in
+4. Or: read the `README.md` first if you want the concept before the setup
+
+These aren't templates you fill in once and forget. They're living systems — designed to improve as you use them.
+
+---
+
+## Who this is for
+
+Anyone building seriously with AI: engineers, PMs, founders, solo builders. The curve is steeper for non-technical builders but the frameworks work regardless — the concepts are the same, the implementation varies by how deep you go.
+
+---
+
+## Built by
+
+Andre Ottoni — Staff PM leading AI Labs. Previously shipped AI agents from 0 to thousands of paying customers at Housecall Pro (+15pp lead conversion, 90%+ same-call activation). Now running AI product at Practice Better.
+
+[andreottoni.com](https://andreottoni.com)
