@@ -2,7 +2,7 @@
 
 Practical systems for people who build with AI — not theory, not tutorials. Frameworks I built and use, made generic enough for anyone to run.
 
-Each system is designed to be filled in for your use case. Open Claude Code in any folder — the `CLAUDE.md` will guide you through the setup.
+Each system is designed to be filled in for your use case. Open Claude Code in any framework folder — its `CLAUDE.md` will guide you through the setup.
 
 ---
 
@@ -12,11 +12,17 @@ Each system is designed to be filled in for your use case. Open Claude Code in a
 |---|---|---|
 | [`evals/`](evals/) | Scorecard design, test suites, LLM-as-judge, the eval pyramid | ✅ Available |
 | [`prompts/`](prompts/) | Pattern library, versioning, A/B testing, one-off flow | ✅ Available |
-| `context/` | Context engineering — what goes in context windows, when, and how | 🔜 Coming |
-| `models/` | Model selection framework — picking the right model for the job | 🔜 Coming |
-| `cost/` | Cost and token management — estimating, tracking, optimizing | 🔜 Coming |
-| `agents/` | Multi-agent orchestration patterns | 🔜 Coming |
-| `os/` | Full AI OS setup — CLAUDE.md patterns, session protocol, memory system | 🔜 Coming |
+| [`context/`](context/) | Context engineering — what's always loaded, what's remembered, what's isolated, when sessions end | ✅ Available |
+
+The three answer one question together: **is what I built reliable?** Prompts are how each instruction is written, context is what surrounds it, evals tell you whether the whole thing works.
+
+### Related, in separate repos
+
+| Looking for | Go to |
+|---|---|
+| Ready-made agents — customer-facing and internal | [AI Agent Framework](https://github.com/deottoni/ai-agent-framework) |
+| Deciding whether to build with AI, specs, cost and model trade-offs | [AI PM OS](https://github.com/deottoni/ai-pm-os) |
+| Getting set up with Claude from zero | [Zero to Claude](https://github.com/deottoni/zero-to-claude) |
 
 ---
 
