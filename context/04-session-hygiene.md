@@ -88,13 +88,13 @@ yet, and offer to add them first. Never make switching mandatory.
 
 ## Worked example: one session, three tasks
 
-A session started as "delete some leftover files", moved to "commit changes across two repos", then "migrate a Drive folder to a new account", then "restructure a framework repo."
+Say a session starts as "fix this bug", moves to "update the docs for the fix", then "move our files to a new storage account", then "start a new feature in a different repo."
 
-| Task | Same session? | What made it work |
+| Task | Same session? | Why |
 |---|---|---|
-| Cleanup → commits | Fine | Both part of the same audit plan, worked item by item |
-| Drive migration | Borderline | Scoped tightly; the decision (new owner, old copy kept for now) went into the storage playbook and memory before moving on |
-| Framework restructure | Better as fresh | New concern, new repo — a good point to switch, after checking the repo's notes captured the scope decision |
+| Bug fix → docs | Fine | Same change, one thread of work |
+| Storage move | Borderline | Unrelated concern; fine only if it's scoped tightly and its decisions (new location, what happens to the old copy) are written down before moving on |
+| New feature, other repo | Fresh session | New concern, new files — switch, after checking the repo's notes capture anything decided along the way |
 
 ---
 

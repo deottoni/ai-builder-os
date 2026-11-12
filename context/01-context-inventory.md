@@ -75,20 +75,22 @@ Once it's filled in, look for these five patterns. Each one points to the file t
 
 ---
 
-## Worked example: a solo consultant's Claude Code setup
+## Worked example: a Claude Code setup across many projects
+
+A typical setup for consultants, AI enthusiasts, or anyone building a portfolio while breaking into AI: several personal projects, some public repos, and a few client or freelance folders, all on one machine.
 
 | Layer | What's there | Finding |
 |---|---|---|
-| Always-on | Global `CLAUDE.md` (~60 lines), symlinked from a private toolbox repo so it's versioned; one `CLAUDE.md` per project | Healthy size. Global rules are about *how to work*; project files hold project facts. |
-| On-demand | ~10 skills (deck builder, design-system extraction, repo audit, localization) | Repo audit walks every project folder — must never run inside a client session |
-| Memory | One file per fact plus a one-line-per-entry index | One entry had grown to ~40 KB of session logs — a changelog, not a memory |
+| Always-on | Global `CLAUDE.md` (~60 lines), versioned in a private repo; one `CLAUDE.md` per project | Healthy size. Global rules are about *how to work*; project files hold project facts. |
+| On-demand | ~10 skills (slide decks, brand extraction, a cross-project audit, translation) | The audit walks every project folder — it must never run inside a client session |
+| Memory | One file per fact plus a one-line-per-entry index | One entry has grown into tens of KB of session logs — a changelog, not a memory |
 | Boundaries | One folder per client, client data never in git | Shared places (plan files, downloads, memory) hold several clients' material with no rule about opening them |
-| Session | Mixed; some sessions ran cleanup, two repos, and a Drive migration in a row | Decisions mostly captured in repos and memory; some lived only in chat |
+| Session | Mixed; some sessions chain several unrelated tasks | Most decisions land in repos and memory; some live only in chat |
 
-**Priorities that came out of it:**
-1. Written client-isolation rule, including shared places, and the repo audit skill disabled in client sessions (boundaries)
-2. A task-switch rule that asks for a fresh session and first checks that notes for the new task are complete (session hygiene)
-3. Trim the oversized memory entry back to facts; move the history to the project's own notes (memory)
+**Priorities this inventory points to:**
+1. A written client-isolation rule that covers shared places, and cross-project skills disabled in client sessions (boundaries)
+2. A task-switch rule that suggests a fresh session and first checks the notes for the new task are complete (session hygiene)
+3. Cut the oversized memory entry back to facts; move the history to the project's own notes (memory)
 
 ---
 

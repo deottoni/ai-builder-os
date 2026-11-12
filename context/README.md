@@ -67,7 +67,7 @@ A context change is a system change. Moving a rule from always-on to a skill, or
 | `03-memory.md` | Persistent memory: what to save, what never to save, structure, decay |
 | `04-session-hygiene.md` | When to start fresh, handoffs, and making notes the source of truth |
 | `05-boundaries.md` | Isolation between clients, customers, and projects — and what to do when it leaks |
-| `profiles/personal-ai-os.md` | Framework applied to a solo builder's Claude Code setup across many projects |
+| `profiles/personal-ai-os.md` | Framework applied to a personal Claude Code setup across many projects |
 | `profiles/customer-agent.md` | Framework applied to a deployed agent that talks to customers |
 
 ---

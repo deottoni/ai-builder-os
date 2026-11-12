@@ -17,7 +17,7 @@ The first decision for any candidate memory is whether it's memory at all.
 | **Project status** | "3 of 12 posts published" | The project's status file; memory may point to it |
 | **Runtime state** | Last-run dates, counters, snooze timers | A state file the logic reads and writes — disposable, not memory |
 | **Only relevant to this conversation** | "We tried approach A first" | Nowhere, unless it becomes a decision |
-| **Memory** | "Prefers concept-first explanations", "Client data never goes in git — decided after a privacy concern", "Engagement is fixed-scope, 10 hours" | Memory |
+| **Memory** | "Prefers short answers with the code first", "Client data never goes in git — decided after a privacy concern", "Engagement is fixed-scope; extra requests need a change order" | Memory |
 
 **What qualifies as memory:** non-obvious, stable for weeks, useful across sessions, and not recorded anywhere the model would naturally look.
 
@@ -27,10 +27,10 @@ The first decision for any candidate memory is whether it's memory at all.
 
 | Type | What it captures | Example |
 |---|---|---|
-| **User** | Who the person is: role, expertise, how they like to work | "New to git; explain concepts before commands" |
+| **User** | Who the person is: role, expertise, how they like to work | "Senior backend engineer, new to frontend; skip basics, explain CSS choices" |
 | **Feedback** | Corrections and confirmed approaches — with the *why* | "Don't summarize at the end of every reply — they read the diff. Why: found it repetitive." |
 | **Project** | Ongoing work, goals, constraints not derivable from the code | "Proposal deadline is 2026-03-14 — client's board meets the next day" |
-| **Reference** | Pointers to external things | "Design tokens' source of truth is the site's `globals.css`" |
+| **Reference** | Pointers to external things | "Bug reports live in the team's issue tracker, project BUGS" |
 
 Feedback memories are the most valuable and the most often skipped. Every correction a user makes is a memory candidate — and so is every time they confirm an approach worked ("yes, exactly like that").
 

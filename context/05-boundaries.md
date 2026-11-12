@@ -87,14 +87,14 @@ Each client folder is a sealed context. A session works on one client.
 
 ## Worked example: closing a boundary gap
 
-**Finding (from the inventory):** one Claude Code setup used for two clients. Per-client folders existed, but a scheduled "repo health" reminder offered to scan all projects at the start of *every* session — including sessions started inside a client folder.
+Take a Claude Code setup used for two clients. Per-client folders exist, but a scheduled "audit all my projects" reminder is offered at the start of *every* session — including sessions started inside a client folder.
 
 | Gap | Fix | Level |
 |---|---|---|
 | Cross-project skill offered in client sessions | Reminder logic skips entirely when the session starts inside the clients folder | 3 |
-| No rule about shared places | Added the "filter by client name before opening" rule | 1 |
-| Client session leftovers in a shared transcripts folder | Deleted by exact path, without opening them | — |
-| A client-specific tool sitting in the generic toolbox repo | Moved into that client's own folder, out of git | 2 |
+| No rule about shared places | Add the "filter by client name before opening" rule | 1 |
+| Old client session files sitting in a shared folder | Delete them by exact path, without opening them | — |
+| A client-specific tool in the generic, versioned toolbox | Move it into that client's own folder, out of git | 2 |
 
 ---
 

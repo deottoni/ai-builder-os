@@ -1,6 +1,6 @@
 # Profile: Personal AI OS
 
-Use this profile when engineering context for your own setup: one person, Claude Code (or similar), many projects on one machine — side projects, a day job, maybe consulting clients.
+Use this profile for a personal setup: Claude Code (or similar) driving many projects on one machine. Typical for consultants, AI enthusiasts, and anyone building a portfolio while breaking into AI — side projects, public repos, a day job, maybe a few clients.
 
 The defining trait: **one global context that touches everything you do.** That's powerful (rules follow you everywhere) and dangerous (anything global leaks everywhere).
 

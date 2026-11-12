@@ -45,6 +45,6 @@ Anyone building seriously with AI: engineers, PMs, founders, solo builders. The 
 
 ## Built by
 
-Andre Ottoni — Staff PM leading AI Labs. Previously shipped AI agents from 0 to thousands of paying customers at Housecall Pro (+15pp lead conversion, 90%+ same-call activation). Now running AI product at Practice Better.
+Andre Ottoni — runs AI product at Practice Better.
 
 [andreottoni.com](https://andreottoni.com)
